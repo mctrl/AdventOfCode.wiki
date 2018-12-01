@@ -36,7 +36,3 @@ Thanks to @Matt and @notAnkur, we have a great system in place for you to submit
 
 ### View Solutions
 Solutions will obviously be listed in the #submissions channel on Discord, but we also have a web interface available, with sorting and filtering capabilities [here](https://zerotomastery.io/events/advent-of-code.html). 
-
-
-## Disclaimer
-**Please note: As with all my challenges there is zero benefit or monetary gain I receive from it. This is just my way of thanking my students and making sure that you are able to continue gaining valuable knowledge outside of just my videos. It would mean a lot to me if you are able to rate my course...5 star reviews make my day :)**
